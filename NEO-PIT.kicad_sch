@@ -5411,6 +5411,18 @@
 		)
 		(uuid "737e1a54-67fc-4870-b6fd-eab3f50153c2")
 	)
+	(text "5V > 3V3 Shifter\nRC IN Comms"
+		(exclude_from_sim no)
+		(at 224.79 166.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "82cc9112-83e1-40eb-809d-17dc19557c00")
+	)
 	(text "C5 & C10 are\nelectrolytic caps"
 		(exclude_from_sim no)
 		(at 350.52 156.21 0)
