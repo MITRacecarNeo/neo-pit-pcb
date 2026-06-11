@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SN74LVC125ADR
+D Quadruple Bus Buffer Gate With 3-State Outputs
+K
+F http://www.ti.com/lit/gpn/sn74lvc125a
+$ENDCMP
+#
+#End Doc Library
