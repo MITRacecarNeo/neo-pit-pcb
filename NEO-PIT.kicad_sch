@@ -9323,18 +9323,6 @@
 		)
 		(uuid "f14e90de-72d7-4e5e-92cb-17aae0eac5bb")
 	)
-	(label "ESC_GND"
-		(at 332.74 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "f448aad9-8fed-47b1-89cf-489bad3b84c5")
-	)
 	(label "HALL_A_5V"
 		(at 287.02 88.9 0)
 		(effects
@@ -9346,18 +9334,6 @@
 			(justify left bottom)
 		)
 		(uuid "f5eb1d3c-de06-4dd6-ae3b-6c667a33ea96")
-	)
-	(label "ESC_GND"
-		(at 375.92 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right bottom)
-		)
-		(uuid "f6efdfac-6190-440e-995e-0492fb41ebf9")
 	)
 	(label "HALL_C_5V"
 		(at 309.88 69.85 180)
@@ -10399,6 +10375,85 @@
 			(project "NEO-PIT"
 				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 332.74 55.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "19e04ecc-c87a-4a5f-96a6-d3d95d6fe5d6")
+		(property "Reference" "#PWR010"
+			(at 326.39 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 328.93 55.8799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 332.74 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 332.74 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d7ebefa-5225-418b-b84d-49eb47540fd4")
+		)
+		(instances
+			(project "NEO-PIT"
+				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -17096,6 +17151,85 @@
 			(project "NEO-PIT"
 				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 375.92 55.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f904d5a9-cd37-4ebb-85a2-4bb72d03ba5a")
+		(property "Reference" "#PWR027"
+			(at 382.27 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 379.73 55.8799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 375.92 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 375.92 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 375.92 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "123a1f9e-eeca-4413-a73e-c442009b4611")
+		)
+		(instances
+			(project "NEO-PIT"
+				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)

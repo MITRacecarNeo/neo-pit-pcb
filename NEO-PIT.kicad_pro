@@ -792,7 +792,7 @@
         "uuid": "06a6d56c-31db-4a55-9a39-43588ec3b058"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR10,#PWR27",
     "variants": []
   },
   "sheets": [
