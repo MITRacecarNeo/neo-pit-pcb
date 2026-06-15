@@ -19116,14 +19116,6 @@
 		(uuid "ac344bd1-02d9-4bad-9305-145b8d9c1c7d")
 	)
 	(segment
-		(start 123.61 100.31)
-		(end 126.679147 97.240853)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "b354dfbc-f062-4c0f-8e2b-349ff5970a97")
-	)
-	(segment
 		(start 155.4975 101.7175)
 		(end 155.4975 99.4975)
 		(width 0.2)
