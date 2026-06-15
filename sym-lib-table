@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "neo-pit") (type "KiCad") (uri "${KIPRJMOD}/neo-pit.kicad_sym") (options "") (descr ""))
+)

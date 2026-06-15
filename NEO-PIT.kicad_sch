@@ -9601,7 +9601,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TEENSY_4.1:TEENSY41"
+		(property "Footprint" "neo-pit:teensy_4.1"
 			(at 53.594 27.432 0)
 			(hide yes)
 			(show_name no)
@@ -10024,7 +10024,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 114.3 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -10117,7 +10117,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 116.078 210.82 90)
 			(hide yes)
 			(show_name no)
@@ -10198,7 +10198,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"
 			(at 220.98 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -10441,7 +10441,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 346.71 97.282 90)
 			(hide yes)
 			(show_name no)
@@ -10521,7 +10521,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT96P240X115-3N"
+		(property "Footprint" "neo-pit:SOT96P240X115-3N-pfet"
 			(at -7.29 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -10668,7 +10668,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 58.42 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -10996,7 +10996,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 323.5452 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11308,7 +11308,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 300.99 94.742 90)
 			(hide yes)
 			(show_name no)
@@ -11389,7 +11389,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_ZH_B6B-ZR_1x06_P1.50mm_Vertical"
 			(at 314.96 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -11482,7 +11482,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"
 			(at 195.58 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -11884,7 +11884,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 310.8452 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -11967,7 +11967,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 182.88 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -12131,7 +12131,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical"
 			(at 179.07 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12216,7 +12216,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 76.2 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -12387,7 +12387,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 336.2452 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12625,7 +12625,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 95.25 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -12719,7 +12719,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 182.88 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -12802,7 +12802,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 74.93 163.322 90)
 			(hide yes)
 			(show_name no)
@@ -13119,7 +13119,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 323.5452 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -13279,7 +13279,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_ZH_B6B-ZR_1x06_P1.50mm_Vertical"
 			(at 281.94 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13527,7 +13527,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P600X175-14N"
+		(property "Footprint" "neo-pit:SOIC127P600X175-14N-leveler"
 			(at 232.41 138.1 0)
 			(hide yes)
 			(show_name no)
@@ -13707,7 +13707,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 298.1452 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -13867,7 +13867,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 97.028 210.82 90)
 			(hide yes)
 			(show_name no)
@@ -13947,7 +13947,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P600X175-14N"
+		(property "Footprint" "neo-pit:SOIC127P600X175-14N-leveler"
 			(at 234.95 239.7 0)
 			(hide yes)
 			(show_name no)
@@ -14205,7 +14205,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 60.198 210.82 90)
 			(hide yes)
 			(show_name no)
@@ -14366,7 +14366,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_VH_B3P-VH_1x03_P3.96mm_Vertical"
 			(at 179.07 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -14526,7 +14526,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 300.99 87.122 90)
 			(hide yes)
 			(show_name no)
@@ -14997,7 +14997,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 298.1452 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -15077,7 +15077,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P600X175-14N"
+		(property "Footprint" "neo-pit:SOIC127P600X175-14N-leveler"
 			(at 334.01 181.28 0)
 			(hide yes)
 			(show_name no)
@@ -15255,7 +15255,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "neo-pit:PinHeader_2x03_P2.54mm_Vertical_ESC-Servo"
 			(at 353.06 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -15663,7 +15663,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_VH_B5P-VH_1x05_P3.96mm_Vertical"
 			(at 179.07 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -15754,7 +15754,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 348.9452 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -15837,7 +15837,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 182.88 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15922,7 +15922,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 336.2452 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -16159,7 +16159,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P600X175-14N"
+		(property "Footprint" "neo-pit:SOIC127P600X175-14N-leveler"
 			(at 232.41 176.2 0)
 			(hide yes)
 			(show_name no)
@@ -16339,7 +16339,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 125.4252 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -16421,7 +16421,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 64.4652 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16503,7 +16503,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 77.978 210.82 90)
 			(hide yes)
 			(show_name no)
@@ -16585,7 +16585,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 348.9452 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -16667,7 +16667,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 310.8452 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -17219,7 +17219,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical"
 			(at 48.26 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -17299,7 +17299,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT95P237X125-3N"
+		(property "Footprint" "neo-pit:SOT95P237X125-3N-zener"
 			(at 97.79 65.1 0)
 			(hide yes)
 			(show_name no)
