@@ -5900,6 +5900,10 @@
 		(uuid "7a9d72a6-8c76-4303-91ee-0df182335727")
 	)
 	(no_connect
+		(at 93.98 104.14)
+		(uuid "7c0533a4-f9e3-4858-8cf4-d323ef181ba1")
+	)
+	(no_connect
 		(at 81.28 104.14)
 		(uuid "7c1da3fd-ee13-4739-b1f5-747540cdb755")
 	)
@@ -6730,16 +6734,6 @@
 			(type dash)
 		)
 		(uuid "43b8ce13-ad85-4925-8a77-882acc9b3d66")
-	)
-	(wire
-		(pts
-			(xy 93.98 104.14) (xy 93.98 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43c4baa8-1a7b-4e2f-be99-80fa2e2e3b98")
 	)
 	(wire
 		(pts
@@ -15388,84 +15382,6 @@
 			(project "NEO-PIT"
 				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
 					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 93.98 106.68 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b851712e-6c06-4c06-b361-fa0fa6bc5766")
-		(property "Reference" "#PWR010"
-			(at 93.98 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 93.98 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 93.98 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 93.98 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d940fefc-9f85-4cf3-9bc3-91472a3ad6b5")
-		)
-		(instances
-			(project "NEO-PIT"
-				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
-					(reference "#PWR010")
 					(unit 1)
 				)
 			)
