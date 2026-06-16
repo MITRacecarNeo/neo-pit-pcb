@@ -2039,198 +2039,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "neo-pit:BZX84C12-TP"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Z"
-				(at 19.05 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "BZX84C12-TP"
-				(at 19.05 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "SOT95P237X125-3N"
-				(at 19.05 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/BZX84C12-TP.pdf"
-				(at 19.05 -194.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "Zener Diodes"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "1.25"
-				(at 19.05 -394.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "833-BZX84C12-TP"
-				(at 19.05 -494.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=833-BZX84C12-TP"
-				(at 19.05 -594.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "MCC"
-				(at 19.05 -694.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "BZX84C12-TP"
-				(at 19.05 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "BZX84C12-TP_1_1"
-				(rectangle
-					(start 5.08 2.54)
-					(end 17.78 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 22.86 0 180)
-					(length 5.08)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "neo-pit:DMG2305UX-7"
 			(pin_names
 				(hide yes)
@@ -5532,6 +5340,12 @@
 		(uuid "fd0aa0b9-4ea3-4d5f-b4e6-8502bb8835ff")
 	)
 	(junction
+		(at 101.6 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "058e9006-23dc-45b6-be24-9b7b2287531e")
+	)
+	(junction
 		(at 322.58 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5548,12 +5362,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0e32a62c-90ea-48d2-bc19-e620b972032c")
-	)
-	(junction
-		(at 124.46 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "10cf8693-e638-450d-9989-cf88655bb199")
 	)
 	(junction
 		(at 238.76 91.44)
@@ -5574,12 +5382,6 @@
 		(uuid "1b3ac26a-e6f2-4c88-8c8a-a65fcba82559")
 	)
 	(junction
-		(at 119.38 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "20208f0d-ce4d-4d82-a37f-03ed36841d63")
-	)
-	(junction
 		(at 238.76 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5592,7 +5394,7 @@
 		(uuid "2ae9a8a5-8e5c-43cc-a87e-303eb55e77ed")
 	)
 	(junction
-		(at 55.88 144.78)
+		(at 73.66 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "35f87f9f-9a43-4489-acb8-2881b340cfbc")
@@ -5718,22 +5520,10 @@
 		(uuid "93b67e49-9740-4ece-a180-438eadc79c2f")
 	)
 	(junction
-		(at 55.88 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "95f54ca8-eb2e-41f5-a075-5e95bb1eaae8")
-	)
-	(junction
 		(at 295.91 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "995ba732-bf32-49f2-94e2-ead78fd9a4f7")
-	)
-	(junction
-		(at 55.88 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9dd08363-e5ac-411a-8e1b-68a597108f0f")
 	)
 	(junction
 		(at 297.18 148.59)
@@ -5748,22 +5538,16 @@
 		(uuid "a75de1ed-6b19-400f-82bf-588efbaf6681")
 	)
 	(junction
-		(at 63.5 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a7f6fdb1-3fe5-4947-83f9-f57a4fa4e97b")
-	)
-	(junction
 		(at 208.28 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "abfbde0d-e387-4887-97c9-10e31f1ec281")
 	)
 	(junction
-		(at 91.44 160.02)
+		(at 91.44 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bd97025f-9fa5-4b96-85b3-81cdd7df9b3f")
+		(uuid "ac91cc96-0405-4820-be4f-a8c4a5cf6b6f")
 	)
 	(junction
 		(at 127 38.1)
@@ -6017,17 +5801,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 160.02) (xy 63.5 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01e94711-eefd-45b2-b178-afd38e37df3d")
-	)
-	(wire
-		(pts
-			(xy 55.88 142.24) (xy 55.88 144.78)
+			(xy 73.66 140.97) (xy 73.66 143.51)
 		)
 		(stroke
 			(width 0)
@@ -6054,6 +5828,16 @@
 			(type dash)
 		)
 		(uuid "0421f47f-6a74-4114-8cf5-e13cc21e6a86")
+	)
+	(wire
+		(pts
+			(xy 91.44 167.64) (xy 91.44 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "049280dc-ab92-4b65-9667-a0550d365eb4")
 	)
 	(wire
 		(pts
@@ -6157,16 +5941,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 144.78) (xy 86.36 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dca2854-0088-4d9e-9a6d-65cfcaf8cc34")
-	)
-	(wire
-		(pts
 			(xy 114.3 66.04) (xy 129.54 66.04)
 		)
 		(stroke
@@ -6227,7 +6001,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 144.78) (xy 55.88 149.86)
+			(xy 73.66 143.51) (xy 73.66 148.59)
 		)
 		(stroke
 			(width 0)
@@ -6284,16 +6058,6 @@
 			(type dash)
 		)
 		(uuid "15287883-29fa-4cba-9580-26fc844e8128")
-	)
-	(wire
-		(pts
-			(xy 124.46 144.78) (xy 119.38 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15411eae-959f-4249-8b47-78ad2550206a")
 	)
 	(wire
 		(pts
@@ -6374,16 +6138,6 @@
 			(type default)
 		)
 		(uuid "1b498d19-58f5-474a-a54e-ad5d87d892fe")
-	)
-	(wire
-		(pts
-			(xy 91.44 152.4) (xy 91.44 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bd1fdc4-1782-4002-9bdf-00a3f5347644")
 	)
 	(wire
 		(pts
@@ -6747,6 +6501,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 143.51) (xy 81.28 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45a9cc74-a10f-478d-a3c2-ea3a2bb46b16")
+	)
+	(wire
+		(pts
 			(xy 309.88 93.98) (xy 307.34 93.98)
 		)
 		(stroke
@@ -6797,6 +6561,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 163.83) (xy 91.44 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4aef2b87-8b33-4a65-9c07-e263afbe7b2e")
+	)
+	(wire
+		(pts
 			(xy 193.04 91.44) (xy 184.15 91.44)
 		)
 		(stroke
@@ -6817,13 +6591,13 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 165.1) (xy 55.88 160.02)
+			(xy 91.44 151.13) (xy 91.44 156.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4d4faf51-6415-4f89-b665-15ede0dc4d19")
+		(uuid "4f792649-6cae-47b5-b3dc-a7a1ebdef3da")
 	)
 	(wire
 		(pts
@@ -6857,16 +6631,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 160.02) (xy 119.38 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "511194b4-383d-4703-90ab-aea76c4431ea")
-	)
-	(wire
-		(pts
 			(xy 213.36 213.36) (xy 215.9 213.36)
 		)
 		(stroke
@@ -6874,16 +6638,6 @@
 			(type default)
 		)
 		(uuid "51f5fb90-c538-445d-9926-221271ec1d04")
-	)
-	(wire
-		(pts
-			(xy 93.98 160.02) (xy 91.44 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5221f329-a5d3-4134-a62b-41c8d19e29d0")
 	)
 	(wire
 		(pts
@@ -6947,6 +6701,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 143.51) (xy 101.6 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58a0a386-df31-404e-9852-a0e360d82748")
+	)
+	(wire
+		(pts
 			(xy 238.76 78.74) (xy 238.76 81.28)
 		)
 		(stroke
@@ -6994,16 +6758,6 @@
 			(type default)
 		)
 		(uuid "5ab49353-9a31-4f3e-b2b7-a88af34aa021")
-	)
-	(wire
-		(pts
-			(xy 101.6 144.78) (xy 119.38 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b8df568-9a1b-40b3-92d0-250fa38c2477")
 	)
 	(wire
 		(pts
@@ -7367,16 +7121,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 156.21) (xy 63.5 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8563d3dc-cbbb-49bd-a0f2-a8c1092731a2")
-	)
-	(wire
-		(pts
 			(xy 213.36 210.82) (xy 213.36 213.36)
 		)
 		(stroke
@@ -7547,7 +7291,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 158.75) (xy 124.46 167.64)
+			(xy 101.6 156.21) (xy 101.6 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7597,7 +7341,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 167.64) (xy 55.88 165.1)
+			(xy 73.66 151.13) (xy 73.66 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7857,7 +7601,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 152.4) (xy 53.34 152.4)
+			(xy 73.66 151.13) (xy 71.12 151.13)
 		)
 		(stroke
 			(width 0)
@@ -7867,17 +7611,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 144.78) (xy 63.5 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b066296b-ab31-4b77-831f-39ef8cedd3d9")
-	)
-	(wire
-		(pts
-			(xy 124.46 144.78) (xy 124.46 151.13)
+			(xy 101.6 143.51) (xy 101.6 148.59)
 		)
 		(stroke
 			(width 0)
@@ -7917,16 +7651,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 152.4) (xy 55.88 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b15b70f6-8e18-481f-bea6-2bad7cd4374c")
-	)
-	(wire
-		(pts
 			(xy 205.74 58.42) (xy 208.28 58.42)
 		)
 		(stroke
@@ -7944,6 +7668,16 @@
 			(type default)
 		)
 		(uuid "b21df690-5e26-471d-9054-c56e7bc20497")
+	)
+	(wire
+		(pts
+			(xy 101.6 167.64) (xy 91.44 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b26f21bc-f853-450d-8e15-a1c24828657c")
 	)
 	(wire
 		(pts
@@ -8027,26 +7761,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 165.1) (xy 71.12 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "babddd8b-1b62-4463-a46e-b6b8905c917d")
-	)
-	(wire
-		(pts
-			(xy 91.44 165.1) (xy 91.44 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb078fbb-afbf-4419-9d7a-24806d7e07c1")
-	)
-	(wire
-		(pts
 			(xy 309.88 175.26) (xy 309.88 177.8)
 		)
 		(stroke
@@ -8114,16 +7828,6 @@
 			(type default)
 		)
 		(uuid "c0ee16d6-7728-4085-9676-a7387d1fc307")
-	)
-	(wire
-		(pts
-			(xy 78.74 165.1) (xy 91.44 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c18b6ccc-1e4d-4867-a3fa-63e75c4d55a3")
 	)
 	(wire
 		(pts
@@ -8247,7 +7951,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 149.86) (xy 53.34 149.86)
+			(xy 73.66 148.59) (xy 71.12 148.59)
 		)
 		(stroke
 			(width 0)
@@ -8327,6 +8031,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 167.64) (xy 91.44 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d11abcab-b871-4e59-97d1-8bd5a3bf6763")
+	)
+	(wire
+		(pts
 			(xy 186.69 40.64) (xy 186.69 43.18)
 		)
 		(stroke
@@ -8347,7 +8061,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 144.78) (xy 124.46 144.78)
+			(xy 104.14 143.51) (xy 101.6 143.51)
 		)
 		(stroke
 			(width 0)
@@ -8467,16 +8181,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 160.02) (xy 119.38 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfd7df42-f679-4e87-911c-7d8e109c13a2")
-	)
-	(wire
-		(pts
 			(xy 288.29 72.39) (xy 288.29 53.34)
 		)
 		(stroke
@@ -8554,16 +8258,6 @@
 			(type default)
 		)
 		(uuid "e61e8a91-7320-45be-ab59-6125d1ee932b")
-	)
-	(wire
-		(pts
-			(xy 55.88 144.78) (xy 63.5 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e74c8af7-821d-4d87-afca-aa1328252b74")
 	)
 	(wire
 		(pts
@@ -10224,7 +9918,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 127 144.78 270)
+		(at 104.14 143.51 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10235,7 +9929,7 @@
 		(fields_autoplaced yes)
 		(uuid "171946a7-cb13-44bf-acd3-f1adfeb1d713")
 		(property "Reference" "#PWR025"
-			(at 123.19 144.78 0)
+			(at 100.33 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10246,7 +9940,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 130.81 144.7799 90)
+			(at 107.95 143.5099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10257,7 +9951,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 144.78 0)
+			(at 104.14 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10268,7 +9962,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 144.78 0)
+			(at 104.14 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10279,7 +9973,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 127 144.78 0)
+			(at 104.14 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10533,151 +10227,6 @@
 			(project "NEO-PIT"
 				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
 					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "neo-pit:DMG2305UX-7")
-		(at 91.44 152.4 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1c19b93b-ed41-4070-b5f3-38afc7ebb571")
-		(property "Reference" "Q1"
-			(at 93.98 137.16 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "DMG2305UX-7"
-			(at 93.98 139.7 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "neo-pit:SOT96P240X115-3N-pfet"
-			(at -7.29 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com//assets/Datasheets/DMG2305UX.pdf"
-			(at -107.29 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "MOSFET P-Ch 20V 5A Enhancement SOT23 Diodes Inc DMG2305UX-7 P-channel MOSFET Transistor, -3.3 A, -20 V, 3-Pin SOT-23"
-			(at 91.44 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "1.15"
-			(at -307.29 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "621-DMG2305UX-7"
-			(at -407.29 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMG2305UX-7?qs=L1DZKBg7t5F%2FNBHrjfxC%252Bg%3D%3D"
-			(at -507.29 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Diodes Incorporated"
-			(at -607.29 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "DMG2305UX-7"
-			(at -707.29 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "cb24a878-e729-427e-bc8d-a5971494098c")
-		)
-		(pin "2"
-			(uuid "a7e1fb09-ecfa-49d7-b7f5-f8dcf45e932c")
-		)
-		(pin "3"
-			(uuid "5c2e9bc7-d47e-40ba-972b-5ac761160c0f")
-		)
-		(instances
-			(project "NEO-PIT"
-				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
-					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -11172,7 +10721,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 55.88 142.24 0)
+		(at 73.66 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11183,7 +10732,7 @@
 		(fields_autoplaced yes)
 		(uuid "2c77208b-f8ee-4159-b3f6-b7d4b365a458")
 		(property "Reference" "#PWR01"
-			(at 55.88 146.05 0)
+			(at 73.66 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11194,7 +10743,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 55.88 137.16 0)
+			(at 73.66 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11204,7 +10753,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 142.24 0)
+			(at 73.66 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11215,7 +10764,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 142.24 0)
+			(at 73.66 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11226,7 +10775,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 55.88 142.24 0)
+			(at 73.66 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11243,84 +10792,6 @@
 			(project "NEO-PIT"
 				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 55.88 167.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2da027d3-360e-4619-94eb-05e7b40e6a5c")
-		(property "Reference" "#PWR024"
-			(at 55.88 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 55.88 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 55.88 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 55.88 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b1922cd1-3053-4ef4-ac84-3ca548226003")
-		)
-		(instances
-			(project "NEO-PIT"
-				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
-					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -12403,6 +11874,150 @@
 		)
 	)
 	(symbol
+		(lib_id "neo-pit:DMG2305UX-7")
+		(at 91.44 151.13 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5001a0e1-26a1-4ec4-ac82-ee9d5d610427")
+		(property "Reference" "Q1"
+			(at 88.9 135.89 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DMG2305UX-7"
+			(at 88.9 138.43 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "neo-pit:SOT96P240X115-3N-pfet"
+			(at 190.17 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com//assets/Datasheets/DMG2305UX.pdf"
+			(at 290.17 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "MOSFET P-Ch 20V 5A Enhancement SOT23 Diodes Inc DMG2305UX-7 P-channel MOSFET Transistor, -3.3 A, -20 V, 3-Pin SOT-23"
+			(at 91.44 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "1.15"
+			(at 490.17 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "621-DMG2305UX-7"
+			(at 590.17 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMG2305UX-7?qs=L1DZKBg7t5F%2FNBHrjfxC%252Bg%3D%3D"
+			(at 690.17 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Diodes Incorporated"
+			(at 790.17 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "DMG2305UX-7"
+			(at 890.17 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "e3d67af9-66d9-4211-a2f5-122ce059c5c9")
+		)
+		(pin "2"
+			(uuid "5a475230-a25d-415e-837a-309ad94b5066")
+		)
+		(pin "3"
+			(uuid "b76e4994-94c0-4e6a-a133-19201c4f6ef2")
+		)
+		(instances
+			(project "NEO-PIT"
+				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 335.28 142.24 0)
 		(unit 1)
@@ -12821,7 +12436,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 74.93 165.1 270)
+		(at 91.44 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12832,27 +12447,29 @@
 		(fields_autoplaced yes)
 		(uuid "6d42e8dc-7d03-491b-98b9-22caa596d175")
 		(property "Reference" "R5"
-			(at 74.93 158.75 90)
+			(at 93.98 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "47k"
-			(at 74.93 161.29 90)
+			(at 93.98 161.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 74.93 163.322 90)
+			(at 89.662 160.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12863,7 +12480,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 165.1 0)
+			(at 91.44 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12874,7 +12491,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 74.93 165.1 0)
+			(at 91.44 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14781,84 +14398,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 124.46 167.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a73e7266-b1e8-4b5b-92de-e94a0582c9aa")
-		(property "Reference" "#PWR026"
-			(at 124.46 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 124.46 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f11bd2ab-c0c4-4b6d-9cd7-a500b7aa628e")
-		)
-		(instances
-			(project "NEO-PIT"
-				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 83.82 106.68 0)
 		(unit 1)
 		(body_style 1)
@@ -16278,7 +15817,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 124.46 154.94 0)
+		(at 101.6 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16289,7 +15828,7 @@
 		(fields_autoplaced yes)
 		(uuid "cc80c0fd-8ce3-4545-850d-b0a48b272a93")
 		(property "Reference" "C15"
-			(at 127.7464 152.7809 0)
+			(at 104.8864 150.2409 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16300,7 +15839,7 @@
 			)
 		)
 		(property "Value" "470uF, 10V"
-			(at 127.7464 155.3209 0)
+			(at 104.8864 152.7809 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16311,7 +15850,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
-			(at 125.4252 158.75 0)
+			(at 102.5652 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16322,7 +15861,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 154.94 0)
+			(at 101.6 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16333,7 +15872,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 124.46 154.94 0)
+			(at 101.6 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16353,88 +15892,6 @@
 			(project "NEO-PIT"
 				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
 					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 63.5 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cde0aa9b-1d17-4328-8235-e18ec4434c35")
-		(property "Reference" "C14"
-			(at 66.7864 150.2409 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "470uF, 10V"
-			(at 66.7864 152.7809 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
-			(at 64.4652 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 63.5 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "245dabdf-5007-41de-9253-2413494375d7")
-		)
-		(pin "1"
-			(uuid "be8f8aa8-1318-47eb-ae17-b1e9f983b10b")
-		)
-		(instances
-			(project "NEO-PIT"
-				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
-					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -17001,6 +16458,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 91.44 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f58fdcee-13ee-4143-b50d-72919326ad6b")
+		(property "Reference" "#PWR026"
+			(at 91.44 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 91.44 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 91.44 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36684b4a-ad7b-4682-901a-c049c8496356")
+		)
+		(instances
+			(project "NEO-PIT"
+				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 95.25 227.33 0)
 		(unit 1)
 		(body_style 1)
@@ -17237,7 +16772,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 48.26 149.86 0)
+		(at 66.04 148.59 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -17248,7 +16783,7 @@
 		(dnp no)
 		(uuid "fd26fcea-56b7-4555-aa84-e36c7d6c9d4e")
 		(property "Reference" "J1"
-			(at 53.34 154.94 0)
+			(at 71.12 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17259,7 +16794,7 @@
 			)
 		)
 		(property "Value" "VCC - JST-VH"
-			(at 53.34 157.48 0)
+			(at 71.12 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17270,7 +16805,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical"
-			(at 48.26 149.86 0)
+			(at 66.04 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17281,7 +16816,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 149.86 0)
+			(at 66.04 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17292,7 +16827,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 48.26 149.86 0)
+			(at 66.04 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17312,151 +16847,6 @@
 			(project "NEO-PIT"
 				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "neo-pit:BZX84C12-TP")
-		(at 116.84 160.02 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fd462975-ad6f-4e9d-bbce-921c4a6792ad")
-		(property "Reference" "Z1"
-			(at 105.41 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BZX84C12-TP"
-			(at 105.41 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "neo-pit:SOT95P237X125-3N-zener"
-			(at 97.79 65.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/BZX84C12-TP.pdf"
-			(at 97.79 -34.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Zener Diodes"
-			(at 116.84 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "1.25"
-			(at 97.79 -234.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "833-BZX84C12-TP"
-			(at 97.79 -334.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=833-BZX84C12-TP"
-			(at 97.79 -434.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "MCC"
-			(at 97.79 -534.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "BZX84C12-TP"
-			(at 97.79 -634.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "3"
-			(uuid "b4575a0b-f793-4f27-8036-0100c0bb8335")
-		)
-		(pin "1"
-			(uuid "ce878dc4-9687-433f-bd26-b9a9b9a1cedf")
-		)
-		(pin "2"
-			(uuid "62e95438-2574-498e-9e1c-072eb136747f")
-		)
-		(instances
-			(project "NEO-PIT"
-				(path "/06a6d56c-31db-4a55-9a39-43588ec3b058"
-					(reference "Z1")
 					(unit 1)
 				)
 			)
