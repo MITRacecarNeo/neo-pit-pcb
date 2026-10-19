@@ -11,3 +11,11 @@ fp-info-cache
 
 # Editor local history
 .history/
+
+# Fabrication Toolkit / KiCad archive backups
+production/backups/
+NEO-PIT-backups/
+
+# Release bundles (attach to GitHub Releases instead of committing)
+dist/
+neo-pit.bak

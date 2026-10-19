@@ -6,6 +6,33 @@ Interfaces the Teensy 4.1 MCU with actuators, sensors, and communication periphe
 
 ---
 
+## Release V1
+
+V1 boards were fabricated, hand-assembled and tested. A respin with minor corrections is planned; see [Known issues](#known-issues-v1).
+
+| Path | Contents |
+|---|---|
+| [`NEO-PIT.kicad_pro`](NEO-PIT.kicad_pro) / `.kicad_sch` / `.kicad_pcb` | KiCad 10 project (schematic + 4-layer layout) |
+| [`neo-pit.kicad_sym`](neo-pit.kicad_sym), [`neo-pit.pretty/`](neo-pit.pretty), [`ecad/`](ecad) | Project symbol/footprint libraries and vendor models |
+| [`export/NEO-PIT.pdf`](export/NEO-PIT.pdf) | Schematic PDF |
+| [`export/neo-pit-pcb-layout.pdf`](export/neo-pit-pcb-layout.pdf), [`export/neo-pit-pcb.step`](export/neo-pit-pcb.step) | Layout PDF and 3D STEP model |
+| [`production/`](production) | JLCPCB-ready Gerbers/drill (`NEO-PIT_V1.zip`), BOM and CPL with LCSC part numbers |
+| [`bom/bom.csv`](bom/bom.csv), [`bom/ibom.html`](bom/ibom.html) | Full BOM (prototype MPNs, Mouser links, LCSC equivalents) and interactive BOM |
+| [`docs/ORDERING_JLCPCB.md`](docs/ORDERING_JLCPCB.md) | How to order assembled boards from JLCPCB |
+| [`tools/export_jlc.py`](tools/export_jlc.py) | Headless regeneration of the `production/` files |
+| [`LICENSE`](LICENSE) | CERN-OHL-S v2 |
+
+**Ordering assembled boards:** upload the three files in `production/` to JLCPCB and follow [docs/ORDERING_JLCPCB.md](docs/ORDERING_JLCPCB.md). JLCPCB places everything, including the Teensy sockets; you supply the Teensy.
+
+### Known issues (V1)
+
+- DRC reports one unrouted `+3V3` connection: the via at (139.0, 98.4) mm isn't joined to the rest of the `+3V3` net. It was present on the tested boards.
+- J7 (MAX7219, JST-VH) sits in front of the Teensy's USB port. With a cable in J7 you can't plug in USB, so unplug J7 to reprogram. To be moved in Rev B.
+- The Teensy sockets are placed by SKT1/SKT2, which are padless, board-only footprints over IC1's outer rows (the holes belong to IC1). Rev B could replace them with real socket footprints and symbols.
+- Some design notes below predate the final schematic. C14, the BZX84C12 gate zener and the on-board I2C pull-ups are described but not populated, and the level shifters are labelled U1a–U2b here but IC2–IC5 on the board.
+
+---
+
 ## Platform
 
 | Item | Part |
@@ -151,3 +178,15 @@ J3/J4 are JST-GH on the PCB side, dupont on the cable end; receiver headers are 
 | 2 | LCE019 sensor pinout | Probe the motor's 6-pin ZH connector to verify +5V/TEMP/A/B/C/GND order. LC Racing does not publish this pinout; RC sensored standard assumed. |
 | 3 | INA226 I2C pull-ups | Breakout confirmed to have 10k pull-ups on SDA/SCL. Omit NEO-PIT pull-up pair for INA226 lines; parallel combination with LSM9DS1 pull-ups ≈ 2.35 kΩ, within spec. |
 | 4 | Receiver PPM logic level | Confirm PPM appears on CH1 and measure output voltage before assuming PPM mode is active. U2b handles both 3V3 and 5V. |
+
+---
+
+## License
+
+Copyright 2026 RACECAR Neo.
+
+This hardware design is licensed under the [CERN Open Hardware Licence Version 2 – Strongly Reciprocal](LICENSE) (CERN-OHL-S v2). You may redistribute and modify it under the terms of that licence. It is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. See the licence for the applicable conditions.
+
+Source location: <https://github.com/MITRacecarNeo/neo-pit-pcb>
+
+If you redistribute or manufacture modified versions, you must keep this notice and make your modified sources available under the same licence.

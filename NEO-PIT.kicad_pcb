@@ -7,6 +7,13 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "NEO-PIT")
+		(date "2026-06-16")
+		(rev "V1")
+		(company "MIT Beaver Works")
+		(comment 1 "Peripheral Interface for Teensy (PIT) - RACECAR Neo V2")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal "In1.Cu_GND")
@@ -176,6 +183,32 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.254)
+				)
+			)
+		)
+		(property "LCSC Part #" "C7661"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "add9d871-d147-48ae-8454-d13d422f2537")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4992bfe-5747-4343-98e1-3c619c26be95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -606,6 +639,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C24497"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f927af8-6451-4f74-b23e-a387c2bb2bbe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -757,6 +803,32 @@
 			(at -184.495 15.665 90)
 			(layer "F.Fab")
 			(uuid "2a69dc6e-df1c-4d48-bf69-5749fb932d19")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C7469977"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c12617fe-4a0a-4674-bc40-a5a0329f8b04")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5627f5e3-9f55-4951-86be-60f2ce310d76")
 			(effects
 				(font
 					(size 1 1)
@@ -1212,6 +1284,32 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C7661"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1f29a12-0271-4657-b9f8-9049bc24292a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e102e06a-a627-49bd-87b4-1a9064ed7126")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74lvc125a"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -1632,6 +1730,32 @@
 			(at 0 4 0)
 			(layer "F.Fab")
 			(uuid "d6113899-a4da-48f9-a4cc-5d3707eb3a6a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C161691"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c0cde66-74ee-476d-a4e4-cb23b6af26e5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b428f57a-5521-4b31-9650-9ef952d9cdea")
 			(effects
 				(font
 					(size 1 1)
@@ -2094,6 +2218,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C24497"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "88b4d02f-94c6-454b-9f01-6a942d4503c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -2252,6 +2389,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17930"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19907ae6-6159-4255-959d-8363b121bd87")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -2403,6 +2553,32 @@
 			(at -7.5 -1 0)
 			(layer "F.Fab")
 			(uuid "fd80c572-ff85-4696-b807-e6ac87092ff1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C161691"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f3ca534-0c02-4e5d-84b3-2fb79aafb8fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31f7c4cc-3d5f-4ea1-9980-a5d52b3de19e")
 			(effects
 				(font
 					(size 1 1)
@@ -2865,6 +3041,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C13585"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe9afd9a-d88c-4380-8cf4-36f671876874")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -3124,6 +3313,32 @@
 			(at 0 4 0)
 			(layer "F.Fab")
 			(uuid "2615d639-539d-41a2-8cb2-9988d65c5f96")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C161691"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5978139-7346-4deb-b971-bfc1077aaacf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f5f9967-2500-4786-9620-2500e2277d28")
 			(effects
 				(font
 					(size 1 1)
@@ -3579,6 +3794,19 @@
 			(at 2.5 6.25 90)
 			(layer "F.Fab")
 			(uuid "aa3d9945-b5d5-4dcc-92c7-f49878d2e54c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C389251"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9f59fda-67c3-4a4f-a254-bc76ab93e857")
 			(effects
 				(font
 					(size 1 1)
@@ -5678,6 +5906,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C160318"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "88207a5b-8348-4dab-b528-a014028de890")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -6007,6 +6248,19 @@
 			(at 0 1.85 0)
 			(layer "F.Fab")
 			(uuid "481cf80c-002d-48eb-ad74-9d4a3564f3b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C13585"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b0c39377-ab9e-4b62-a575-50877950a52f")
 			(effects
 				(font
 					(size 1 1)
@@ -6389,7 +6643,7 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.35 -16.51)
@@ -7295,6 +7549,182 @@
 			)
 		)
 	)
+	(footprint "neo-pit:Teensy41_Socket_1x24_P2.54mm_AssemblyOnly"
+		(layer "F.Cu")
+		(uuid "80866fb9-a5eb-487a-9405-db1fd9d2c956")
+		(at 147.74 100.31)
+		(descr "Placement-only marker for a 1x24 2.54mm female socket under one Teensy 4.1 pin row. No pads: the holes come from the teensy_4.1 footprint. Exists so JLCPCB can assemble the sockets (designator + CPL position).")
+		(tags "teensy socket assembly")
+		(property "Reference" "SKT1"
+			(at 0 -2.2 0)
+			(layer "F.Fab")
+			(uuid "218eb0f2-5331-444a-b3fd-bd377bc5554f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Teensy socket 1x24"
+			(at 0 2.2 0)
+			(layer "F.Fab")
+			(uuid "01615fc5-9f61-4ad9-9700-02ab6c85d295")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04c2d54e-b3aa-4281-a56b-bc8721dce3e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d5d06dd-ce2f-4570-a9b8-7ec580dae25e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C41376163"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2b6a4cc-2c73-43bb-afcd-0bb4d068ed06")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr through_hole board_only)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -30.48 -1.27)
+			(end 30.48 1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "5f552ac3-4268-4576-b13f-445abdaeab89")
+		)
+		(fp_line
+			(start -30.48 0)
+			(end -29.21 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3e292051-5996-4f98-8b61-132b6501b5b8")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "neo-pit:Teensy41_Socket_1x24_P2.54mm_AssemblyOnly"
+		(layer "F.Cu")
+		(uuid "aac42392-a063-4605-93d5-f504b2735b53")
+		(at 147.74 115.55)
+		(descr "Placement-only marker for a 1x24 2.54mm female socket under one Teensy 4.1 pin row. No pads: the holes come from the teensy_4.1 footprint. Exists so JLCPCB can assemble the sockets (designator + CPL position).")
+		(tags "teensy socket assembly")
+		(property "Reference" "SKT2"
+			(at 0 -2.2 0)
+			(layer "F.Fab")
+			(uuid "e3e281a4-ede5-4784-ab9f-a8c31aa2a42b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Teensy socket 1x24"
+			(at 0 2.2 0)
+			(layer "F.Fab")
+			(uuid "7a77f12f-cebc-4a84-9ab9-d3c3b6cf73ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5b60df2-510d-48c7-81e0-c00d6acf819e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a1d9b34-abe7-43c7-b755-8e06ca02d5d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C41376163"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4754076-69e4-416c-b6d3-7747ee84308d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr through_hole board_only)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -30.48 -1.27)
+			(end 30.48 1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "5e6d1bd3-0a39-4798-b101-adb4fbb3a54a")
+		)
+		(fp_line
+			(start -30.48 0)
+			(end -29.21 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a25a3eeb-6991-4a6b-bb22-1ca15f513849")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Connector_JST:JST_ZH_B6B-ZR_1x06_P1.50mm_Vertical"
 		(layer "F.Cu")
 		(uuid "5629b00f-9990-46b2-993c-643e241e26d3")
@@ -7316,6 +7746,32 @@
 			(at 3.75 3.4 90)
 			(layer "F.Fab")
 			(uuid "5e795545-b63d-4cde-8cf9-edd83f4d5b50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C495631"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c5ce4bb-8b03-47e1-b88c-0266f0eb7a7d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e414c8f-2ef3-482b-8113-465b76e580ba")
 			(effects
 				(font
 					(size 1 1)
@@ -7960,6 +8416,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C160316"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cf44aff-f0b6-45e8-9866-adc0b2d7ee96")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -8274,6 +8743,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17902"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "807796b6-e83b-454d-a7f1-7997caeb3aad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -8425,6 +8907,32 @@
 			(at 0 4.35 0)
 			(layer "F.Fab")
 			(uuid "85d2b99e-9029-48c0-a985-1b48b2d960a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C7469977"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8395e995-7c05-4305-b1b2-a547dd37a310")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd16cc5d-0dd3-472c-898d-2f2f38e19e74")
 			(effects
 				(font
 					(size 1 1)
@@ -8879,6 +9387,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C160316"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af377898-f31d-487e-b6da-b382d90dbc84")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -9193,6 +9714,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C24497"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "300101da-e407-4fe6-bdae-5ac73d44ad79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -9351,6 +9885,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25833"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66222099-ae15-4eba-9239-f6552a986368")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -9502,6 +10049,32 @@
 			(at 0 4 0)
 			(layer "F.Fab")
 			(uuid "2aa776f7-eb37-4096-9ded-b6c123d98881")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C161692"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c60801f6-4b00-4893-b1d5-cb8276e8482d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1378d22c-2ed9-4df9-a4ec-9f0dd8aacd15")
 			(effects
 				(font
 					(size 1 1)
@@ -9985,6 +10558,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C160315"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c25fad49-6346-4bb5-a749-04dadbcb3aec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -10281,6 +10867,32 @@
 			(at 1.27 7.46 0)
 			(layer "F.Fab")
 			(uuid "20eb354e-783b-444a-afb1-3359605b32d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C65114"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03fc58c8-457f-415e-bf02-12df98379fe7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9e56ec8-d690-42f4-b260-35323d806163")
 			(effects
 				(font
 					(size 1 1)
@@ -10727,6 +11339,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17902"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6010956-68b2-4f84-8f43-a7c62f1ae2e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -10878,6 +11503,19 @@
 			(at 0 1.83 90)
 			(layer "F.Fab")
 			(uuid "2faa1104-31c2-47e8-a8a6-ee7da9766c54")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C17930"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a05897bd-299d-41fc-9d77-be839c0e621f")
 			(effects
 				(font
 					(size 1 1)
@@ -11043,6 +11681,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17930"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6024c843-83d2-4e7e-aca3-67488776a41c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -11194,6 +11845,19 @@
 			(at 0 1.85 0)
 			(layer "F.Fab")
 			(uuid "a9c659ed-ebdb-4be6-882c-221376e83510")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C24497"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5caa270e-d8e9-44d9-b501-2f4edb37c346")
 			(effects
 				(font
 					(size 1 1)
@@ -11358,6 +12022,32 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.254)
+				)
+			)
+		)
+		(property "LCSC Part #" "C150470"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "096d6f4c-d5f8-45b9-b066-2bd6ed9fe80d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50deff97-00a3-4046-816e-4b3b43cb414c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11682,6 +12372,32 @@
 			(at 3.75 3.4 90)
 			(layer "F.Fab")
 			(uuid "59cee9fa-d6ed-40df-9762-bebf8648b294")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C495631"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "080300fd-38c8-4cd7-8908-04dfe54e10cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02310134-ba6d-4fd6-b1af-346c6974c738")
 			(effects
 				(font
 					(size 1 1)
@@ -12218,6 +12934,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C130717"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef7b2832-be15-4a62-9deb-852fa8c051d8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -12440,6 +13169,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C49018"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9225564b-c926-45f7-a51b-4e9e8c593a13")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -12655,6 +13397,32 @@
 			(at 0 4 0)
 			(layer "F.Fab")
 			(uuid "dea07794-71b6-4f5a-b333-74e5822ba164")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C161692"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d81a212-6a35-4a3f-a38e-25ecbdc86996")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "753a5367-ad18-4704-9b46-2a5894eba8a4")
 			(effects
 				(font
 					(size 1 1)
@@ -13138,6 +13906,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C24497"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc4a2f36-2e9e-40b9-b881-a5ffc34ecabc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -13294,6 +14075,32 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.254)
+				)
+			)
+		)
+		(property "LCSC Part #" "C155176"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d8a45f3-c3bb-400a-8b4e-0b08d6eef80c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83120065-2f5a-4aaf-90e9-c8baa7ce5dd4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13725,6 +14532,32 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C155176"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea4de477-9a09-42db-bb71-1c71a30ccf4c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e7a802f-9733-4c7f-99e6-2c840c2e251a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74ahct125"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -14152,6 +14985,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2298"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1fcfaa5b-2e69-425d-ba3d-84c51f1a3fe5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -14374,6 +15220,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C24497"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a886306-6968-433b-a105-1477e615cdd8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -14532,6 +15391,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17930"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3e00b88-24bd-4ad5-a898-697b69933132")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -14683,6 +15555,19 @@
 			(at 0 1.83 90)
 			(layer "F.Fab")
 			(uuid "54ecac4f-3353-40dc-a3d0-ceb5340f310f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C14641"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c425d48-6646-45b0-a098-afc4caff714f")
 			(effects
 				(font
 					(size 1 1)
@@ -15013,6 +15898,19 @@
 			(at 0 1.83 90)
 			(layer "F.Fab")
 			(uuid "ebda9569-cf87-4e0b-b180-12d49206aed6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C17902"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a92ae8a-1c70-4c31-93f7-4d03eba35047")
 			(effects
 				(font
 					(size 1 1)
@@ -18412,14 +19310,6 @@
 		(uuid "5bae8a79-e8e4-49a0-a90e-0a02974d89a8")
 	)
 	(segment
-		(start 159.893 94.615)
-		(end 166.413 94.615)
-		(width 0.762)
-		(layer "F.Cu")
-		(net "VCC")
-		(uuid "6a81cb2d-1df3-4e52-98b8-565d2937d94a")
-	)
-	(segment
 		(start 123.61 115.55)
 		(end 123.61 117.29)
 		(width 0.2)
@@ -18546,22 +19436,6 @@
 		(layer "F.Cu")
 		(net "Net-(IC3-3Y)")
 		(uuid "cd694d2f-cf2e-48fb-83e5-e1820a29d067")
-	)
-	(segment
-		(start 171.405 95.575)
-		(end 171.45 95.53)
-		(width 0.762)
-		(layer "F.Cu")
-		(net "Net-(Q1-G)")
-		(uuid "76bee9e1-ca44-424b-a0f9-a369e047b65c")
-	)
-	(segment
-		(start 168.613 95.575)
-		(end 171.405 95.575)
-		(width 0.762)
-		(layer "F.Cu")
-		(net "Net-(Q1-G)")
-		(uuid "897e0d31-5cd8-4a7a-99bd-d8ba95cbad29")
 	)
 	(segment
 		(start 126.15 115.61)
@@ -19346,6 +20220,30 @@
 		(layer "F.Cu")
 		(net "Net-(IC2-1Y)")
 		(uuid "f84f6683-7ef1-4c11-bf83-5d7d0544cc4e")
+	)
+	(segment
+		(start 171.405 95.575)
+		(end 171.45 95.53)
+		(width 0.762)
+		(layer "F.Cu")
+		(net "Net-(Q1-G)")
+		(uuid "76bee9e1-ca44-424b-a0f9-a369e047b65c")
+	)
+	(segment
+		(start 168.613 95.575)
+		(end 171.405 95.575)
+		(width 0.762)
+		(layer "F.Cu")
+		(net "Net-(Q1-G)")
+		(uuid "897e0d31-5cd8-4a7a-99bd-d8ba95cbad29")
+	)
+	(segment
+		(start 159.893 94.615)
+		(end 166.413 94.615)
+		(width 0.762)
+		(layer "F.Cu")
+		(net "VCC")
+		(uuid "6a81cb2d-1df3-4e52-98b8-565d2937d94a")
 	)
 	(segment
 		(start 129.5 121.5)
