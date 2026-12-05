@@ -16,6 +16,7 @@ V1 boards were fabricated, hand-assembled and tested. A respin with minor correc
 | [`neo-pit.kicad_sym`](neo-pit.kicad_sym), [`neo-pit.pretty/`](neo-pit.pretty), [`ecad/`](ecad) | Project symbol/footprint libraries and vendor models |
 | [`export/NEO-PIT.pdf`](export/NEO-PIT.pdf) | Schematic PDF |
 | [`export/neo-pit-pcb-layout.pdf`](export/neo-pit-pcb-layout.pdf), [`export/neo-pit-pcb.step`](export/neo-pit-pcb.step) | Layout PDF and 3D STEP model |
+| [`export/NEO-PIT-wiring.svg`](export/NEO-PIT-wiring.svg) | Wiring diagram: every connector wired to its device, drawn on the board outline |
 | [`production/`](production) | JLCPCB-ready Gerbers/drill (`NEO-PIT_V1.zip`), BOM and CPL with LCSC part numbers |
 | [`bom/bom.csv`](bom/bom.csv), [`bom/ibom.html`](bom/ibom.html) | Full BOM (prototype MPNs, Mouser links, LCSC equivalents) and interactive BOM |
 | [`docs/ORDERING_JLCPCB.md`](docs/ORDERING_JLCPCB.md) | How to order assembled boards from JLCPCB |
@@ -157,6 +158,12 @@ RC 3-pin convention (J2, J3, J4): SIG on pin 1, VCC on pin 2, GND on pin 3.
 | `J10` | JST-GH 4-pin | 3V3, GND, SDA, SCL | INA226 |
 | `J11` | JST-GH 4-pin | 3V3, GND, SDA, SCL | LSM9DS1 |
 | `J12` | JST-GH 3-pin | RX, TX, GND | Pi UART; matches Pi GPIO header convention |
+
+### Wiring diagram
+
+Each connector wired to its device, drawn on the board outline, pads and silkscreen from `NEO-PIT.kicad_pcb` (top view, 2.4:1). Pin nets come from the PCB netlist.
+
+![NEO-PIT wiring diagram](export/NEO-PIT-wiring.svg)
 
 ### Connector deviations from all-GH/dupont
 
