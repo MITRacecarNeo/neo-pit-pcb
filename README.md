@@ -155,8 +155,8 @@ RC 3-pin convention (J2, J3, J4): SIG on pin 1, VCC on pin 2, GND on pin 3.
 | `J7` | JST-VH 5-pin | +5V, GND, DIN, CLK, CS | MAX7219; VH required — worst-case load ~3.84 A at 20 mA/LED |
 | `J8` | JST-VH 3-pin | +5V, DIN_1, GND | WS2812B strip 1 (Teensy pin 6) |
 | `J9` | JST-VH 3-pin | +5V, DIN_2, GND | WS2812B strip 2 (Teensy pin 9) |
-| `J10` | JST-GH 4-pin | 3V3, GND, SDA, SCL | INA226 |
-| `J11` | JST-GH 4-pin | 3V3, GND, SDA, SCL | LSM9DS1 |
+| `J10` | JST-GH 4-pin | 3V3, SDA, SCL, GND | INA226 |
+| `J11` | JST-GH 4-pin | 3V3, SDA, SCL, GND | LSM9DS1 |
 | `J12` | JST-GH 3-pin | RX, TX, GND | Pi UART; matches Pi GPIO header convention |
 
 ### Wiring diagram
